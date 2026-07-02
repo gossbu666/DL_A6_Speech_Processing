@@ -1,0 +1,30 @@
+{
+  "us": {
+    "file": "saved/clone_us.wav",
+    "cosine": 0.914,
+    "duration_s": 5.35,
+    "rms": 0.0649,
+    "centroid_hz": 1408.5
+  },
+  "br": {
+    "file": "saved/clone_br.wav",
+    "cosine": 0.906,
+    "duration_s": 4.54,
+    "rms": 0.0913,
+    "centroid_hz": 1594.6
+  },
+  "india": {
+    "file": "saved/clone_india.wav",
+    "cosine": 0.926,
+    "duration_s": 5.18,
+    "rms": 0.0505,
+    "centroid_hz": 1511.6
+  },
+  "au": {
+    "file": "saved/clone_au.wav",
+    "cosine": 0.902,
+    "duration_s": 5.11,
+    "rms": 0.1016,
+    "centroid_hz": 1598.3
+  }
+}

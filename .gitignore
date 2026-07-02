@@ -1,0 +1,24 @@
+# Datasets (SpeechCommands ~2.3GB, auto-downloaded)
+data/
+
+# Environments + cloned OpenVoice/MeloTTS repos (large; recreated via README)
+.venv/
+_openvoice/
+__pycache__/
+*.pyc
+
+# Model weights + base (pre-clone) audio
+saved/*.pt
+saved/base_*.wav
+
+# Personal voice recording + VAD segments (privacy — cloned result clips ARE committed)
+my_voice.*
+processed/
+saved/processed/
+sample_speech.wav
+
+# Dev scaffolding (not part of the submission)
+_dev_*.py
+_assemble_notebook.py
+saved/processed/
+*.log
